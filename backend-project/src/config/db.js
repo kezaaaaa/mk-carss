@@ -11,4 +11,14 @@ const pool = mysql.createPool({
   dateStrings: true,
 });
 
+// Test connection
+pool.getConnection()
+  .then(conn => {
+    console.log('Database connected successfully to:', process.env.DB_NAME || 'mk_cars');
+    conn.release();
+  })
+  .catch(err => {
+    console.error('Database connection failed:', err.message);
+  });
+
 module.exports = pool;

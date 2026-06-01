@@ -33,6 +33,7 @@ export default function Layout({ children }) {
           <nav className="flex flex-wrap items-center gap-2">
             {navLink('/', 'Dashboard')}
             {navLink('/employees', 'Employees')}
+            {navLink('/reports', 'Reports')}
           </nav>
           <div className="flex items-center gap-3">
             <div className="text-right text-sm">

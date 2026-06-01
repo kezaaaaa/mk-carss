@@ -45,7 +45,7 @@ async function login(req, res) {
       user: req.session.user,
     });
   } catch (error) {
-    console.error('Login error:', error);
+    console.error('Detailed Login Error:', error);
     return res.status(500).json({ message: 'Server error during login.' });
   }
 }
